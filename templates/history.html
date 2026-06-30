@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Blockchain History</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+  <div class="container mt-5">
+
+    <h2 class="mb-4">
+      Blockchain History
+    </h2>
+
+    <table class="table table-striped table-bordered">
+
+      <thead class="table-dark">
+
+        <tr>
+
+          <th>ID</th>
+
+          <th>Dataset</th>
+
+          <th>Dataset Hash</th>
+
+          <th>Previous Hash</th>
+
+          <th>Current Hash</th>
+
+          <th>Timestamp</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        {% for block in blocks %}
+
+        <tr>
+
+          <td>{{ block.id }}</td>
+
+          <td>{{ block.dataset_name }}</td>
+
+          <td style="font-size:11px;">{{ block.dataset_hash }}</td>
+
+          <td style="font-size:11px;">{{ block.previous_hash }}</td>
+
+          <td style="font-size:11px;">{{ block.current_hash }}</td>
+
+          <td>{{ block.timestamp }}</td>
+
+        </tr>
+
+        {% endfor %}
+
+      </tbody>
+
+    </table>
+
+    <a href="/" class="btn btn-primary">
+      Back
+    </a>
+
+  </div>
+
+</body>
+
+</html>

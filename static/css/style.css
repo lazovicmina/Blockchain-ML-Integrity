@@ -1,0 +1,31 @@
+body {
+
+  background: #f4f6f9;
+
+}
+
+.card {
+
+  border: none;
+
+  border-radius: 18px;
+
+}
+
+.btn {
+
+  border-radius: 10px;
+
+}
+
+.table {
+
+  font-size: 14px;
+
+}
+
+.navbar-brand {
+
+  font-size: 22px;
+
+}

@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow">
+
+  <div class="card-body">
+
+    <div class="text-center mb-4">
+
+      <i class="bi bi-check-circle-fill text-success display-3"></i>
+
+      <h2 class="mt-3 text-success">
+
+        Dataset Successfully Registered
+
+      </h2>
+
+    </div>
+
+    <div class="row">
+
+      <div class="col-md-6 mb-3">
+
+        <div class="card bg-light h-100">
+
+          <div class="card-body">
+
+            <h5>
+              <i class="bi bi-file-earmark-text"></i>
+              Dataset
+            </h5>
+
+            <p>{{ filename }}</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-6 mb-3">
+
+        <div class="card bg-light h-100">
+
+          <div class="card-body">
+
+            <h5>
+              <i class="bi bi-box"></i>
+              Block Index
+            </h5>
+
+            <p>{{ block.index }}</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="card bg-light mb-3">
+
+      <div class="card-body">
+
+        <h5>
+          <i class="bi bi-shield-lock"></i>
+          SHA-256 Dataset Hash
+        </h5>
+
+        <small style="word-break: break-all;">
+          {{ dataset_hash }}
+        </small>
+
+      </div>
+
+    </div>
+
+    <div class="card bg-light mb-4">
+
+      <div class="card-body">
+
+        <h5>
+          <i class="bi bi-link-45deg"></i>
+          Current Block Hash
+        </h5>
+
+        <small style="word-break: break-all;">
+          {{ block.current_hash }}
+        </small>
+
+      </div>
+
+    </div>
+
+    <div class="text-center">
+
+      <a href="/" class="btn btn-primary me-2">
+
+        <i class="bi bi-upload"></i>
+
+        Register Another Dataset
+
+      </a>
+
+      <a href="/history" class="btn btn-dark">
+
+        <i class="bi bi-clock-history"></i>
+
+        View Blockchain History
+
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+{% endblock %}

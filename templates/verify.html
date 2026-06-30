@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <title>Verify Dataset</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+  <div class="container mt-5">
+
+    <div class="card shadow">
+
+      <div class="card-body">
+
+        <h2 class="mb-4">
+          Verify Dataset Integrity
+        </h2>
+
+        <form action="/verify" method="POST" enctype="multipart/form-data">
+
+          <div class="mb-3">
+
+            <label class="form-label">
+              Select CSV Dataset
+            </label>
+
+            <input type="file" class="form-control" name="dataset" accept=".csv" required>
+
+          </div>
+
+          <button class="btn btn-success">
+
+            Verify Dataset
+
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

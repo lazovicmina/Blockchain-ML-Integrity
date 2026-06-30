@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+uploads/*
+!uploads/.gitkeep
+
+database/blockchain.db
+
+.vscode/
+
+.DS_Store
+Thumbs.db
